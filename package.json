@@ -1,0 +1,14 @@
+{
+  "name": "pythagorean-fishing-ai",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@google/genai": "^2.0.0"
+  }
+}
